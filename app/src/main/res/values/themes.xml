@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CBSEToppers" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Let system decor window fit the screen content -->
+    </style>
+</resources>
